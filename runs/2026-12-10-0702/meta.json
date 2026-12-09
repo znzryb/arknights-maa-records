@@ -1,0 +1,12 @@
+{
+  "run_id": "2026-12-10-0702",
+  "day": "2026-12-10",
+  "started": "07:02:48",
+  "finished": "07:20:29",
+  "outcome": "全部完成，DS-8 结算 2 次",
+  "stage": "DS-8",
+  "depot": true,
+  "drops": 2,
+  "errors": 0,
+  "annihilation": "已取消"
+}
