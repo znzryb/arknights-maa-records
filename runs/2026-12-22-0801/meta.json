@@ -1,0 +1,12 @@
+{
+  "run_id": "2026-12-22-0801",
+  "day": "2026-12-22",
+  "started": "08:01:19",
+  "finished": "08:21:29",
+  "outcome": "全部完成，UR-7 结算 1 次",
+  "stage": "UR-7",
+  "depot": true,
+  "drops": 1,
+  "errors": 0,
+  "annihilation": "已取消"
+}
