@@ -1,0 +1,12 @@
+{
+  "run_id": "2026-12-30-0808",
+  "day": "2026-12-30",
+  "started": "08:08:01",
+  "finished": "08:23:45",
+  "outcome": "全部完成，PR-C-2 结算 1 次",
+  "stage": "PR-C-2",
+  "depot": true,
+  "drops": 1,
+  "errors": 0,
+  "annihilation": "已取消"
+}
