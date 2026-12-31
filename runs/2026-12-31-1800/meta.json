@@ -1,0 +1,12 @@
+{
+  "run_id": "2026-12-31-1800",
+  "day": "2026-12-31",
+  "started": "18:00:00",
+  "finished": "18:13:52",
+  "outcome": "全部完成，CE-6 结算 1 次",
+  "stage": "CE-6",
+  "depot": false,
+  "drops": 1,
+  "errors": 0,
+  "annihilation": "已取消"
+}
